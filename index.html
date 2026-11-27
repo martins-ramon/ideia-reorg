@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1f3f7">
+  <meta name="description" content="Matriz de responsabilidades da IDEIA antes e depois da reorganização.">
+  <title>Reorganização de IDeIA | TOTVS</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="page" data-period="before">
+    <header class="page-header">
+      <div>
+        <p class="identity">TOTVS <span aria-hidden="true">/</span> IDEIA</p>
+        <h1>Reorganização de IDeIA</h1>
+        <p class="subtitle">Matriz de responsabilidades por disciplina e tribe</p>
+      </div>
+      <div class="page-actions">
+        <button type="button" id="source-button">Quadro original</button>
+        <button type="button" id="print-button">Imprimir / PDF</button>
+      </div>
+    </header>
+
+    <header class="stage-controls">
+      <div>
+        <h2 id="stage-title" aria-live="polite">Responsabilidades atuais</h2>
+        <a class="movement-link after-only" href="#people-title">Ver movimentações</a>
+      </div>
+      <div class="view-options" role="group" aria-label="Escolher visão">
+        <button type="button" data-view="before" data-heading="Responsabilidades atuais" aria-pressed="true" aria-controls="responsibility-matrix people-section">Visão atual</button>
+        <button type="button" data-view="after" data-heading="Responsabilidades na nova estrutura" aria-pressed="false" aria-controls="responsibility-matrix people-section">Nova visão</button>
+        <button type="button" data-view="compare" data-heading="Comparação de responsabilidades" aria-pressed="false" aria-controls="responsibility-matrix people-section">Antes / Depois</button>
+      </div>
+    </header>
+
+    <section class="board" aria-labelledby="stage-title">
+      <p class="scroll-hint">Deslize a matriz para ver todas as colunas.</p>
+      <div class="matrix-scroll" role="region" aria-label="Matriz de responsabilidades" tabindex="0">
+        <table id="responsibility-matrix" class="matrix" aria-describedby="matrix-legend">
+          <caption class="sr-only">Responsabilidades por disciplina e tribe</caption>
+          <colgroup><col class="discipline-track"></colgroup>
+          <colgroup span="4" class="before"></colgroup>
+          <colgroup span="4" class="after"></colgroup>
+          <thead>
+            <tr class="period-row">
+              <td class="period-offset" aria-hidden="true"></td>
+              <th colspan="4" scope="colgroup" class="before period-heading period-start">Antes da reorganização</th>
+              <th colspan="4" scope="colgroup" class="after period-heading period-start">Depois da reorganização</th>
+            </tr>
+            <tr id="tribe-headings">
+              <th scope="col" class="discipline-column">Disciplina</th>
+            </tr>
+          </thead>
+        </table>
+      </div>
+      <noscript><p class="no-script">Ative o JavaScript no navegador para visualizar a matriz.</p></noscript>
+      <ul class="legend" id="matrix-legend" aria-label="Legenda">
+        <li class="after-only"><span class="change-dot" aria-hidden="true"></span>Mudança de responsabilidade ou status</li>
+        <li class="before-only"><strong>n/a</strong> Não se aplica</li>
+        <li class="after-only"><strong>TBD</strong> A definir</li>
+      </ul>
+    </section>
+
+    <section class="people-section after-only" id="people-section" aria-labelledby="people-title">
+      <h2 id="people-title" tabindex="-1">Movimentação de pessoas</h2>
+      <div class="transfer-grid" id="transfers"></div>
+    </section>
+  </main>
+
+  <dialog id="source-dialog" aria-labelledby="source-title">
+    <div class="dialog-heading">
+      <h2 id="source-title">Quadro original</h2>
+      <form method="dialog"><button type="submit">Fechar</button></form>
+    </div>
+    <img src="assets/quadro-ideia.jpeg" alt="Foto do quadro da IDEIA com anotações sobre Ecossistema, OES, Produto, GEDIA e as plataformas de Dados e IA.">
+  </dialog>
+</body>
+</html>
