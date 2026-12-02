@@ -28,9 +28,9 @@ window.IDEIA_CONTENT = {
     {
       name: 'Produto',
       rows: [
-        ['Studio', ['n/a'], ['IA']],
-        ['Data', ['n/a'], ['IA']],
-        ['Garden', ['GEDIA'], ['IA']],
+        ['LYNN Studio', ['n/a'], ['IA']],
+        ['LYNN Data', ['n/a'], ['IA']],
+        ['LYNN Garden', ['GEDIA'], ['IA']],
       ],
     },
     {
@@ -58,6 +58,11 @@ window.IDEIA_CONTENT = {
       from: 'ID',
       to: 'GEDIA',
       people: ['Furtado', 'Isabela', 'Rafael Salgueiro', 'Viviane', 'Guilherme', 'José', 'Gustavo', 'Sandro'],
+    },
+    {
+      from: 'OES',
+      to: 'GEDIA',
+      people: ['Caroline'],
     },
   ],
 };
